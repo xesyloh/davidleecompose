@@ -1,10 +1,10 @@
 # ---- Site basics (edit these) ----
 title: "David Lee"
 title_separator: "|"
-subtitle: "Sound Design & Game Music"
-description: "Audio engineer, sound designer and composer for games."
+subtitle: "Game Music & Sound Design"
+description: "Audio engineer, composer and sound designer for games."
 name: "David Lee"
-email: "your-email@example.com"   # <- change this
+email: "david.lee133@hotmail.com"   # <- change this
 
 # ---- Hosting settings (already set for your URL, don't change) ----
 url: "https://xesyloh.github.io"
@@ -23,12 +23,12 @@ include:
 # ---- Sidebar profile (shows on About/Contact pages) ----
 author:
   name: "David Lee"
-  bio: "Audio engineer, sound designer & composer for games."
-  location: "Your City"            # <- change or delete this line
+  bio: "Audio engineer, composer and sound designer for games."
+  location: "Toronto, Canada"            # <- change or delete this line
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      url: "mailto:your-email@example.com"   # <- change
+      url: "mailto:david.lee133@hotmail.com"   # <- change
     - label: "SoundCloud"
       icon: "fab fa-fw fa-soundcloud"
       url: "https://soundcloud.com/your-name"  # <- change or delete
