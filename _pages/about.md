@@ -9,15 +9,14 @@ I'm passionate about building audio that supports gameplay and storytelling, fro
 
 **What I do**
 
-- Sound design and SFX creation
 - Original music composition
+- Sound design and SFX creation
 - Mixing and mastering
-- Audio implementation (FMOD, Wwise, Unity, Unreal)
+- Audio implementation (FMOD Studio, Wwise)
 
 **Tools I use**
 
-- DAW: *(e.g. Reaper, Ableton, Cubase)*
+- DAW: *(e.g. Logic Pro X, Pro Tools, Reaper, Dorico)*
 - Middleware: *(e.g. FMOD, Wwise)*
-- Engines: *(e.g. Unity, Unreal)*
 
 *(Edit this page: `_pages/about.md`)*
