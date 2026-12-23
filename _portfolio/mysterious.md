@@ -1,6 +1,8 @@
 ---
 title: "Mysterious Fairy Land - Original Music Composition"
 excerpt: "Original Music Composition"
+header:
+  teaser: /assets/images/mfl-thumbnail.png
 ---
 
 **Role:** Composer
