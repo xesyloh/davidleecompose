@@ -13,3 +13,10 @@ excerpt: "Original Music Composition"
 ## Video
 
 {% include video id="4qRZDaxVFDzo01TC6TvS3iXwCaHqHXjyUzxNso00Bd01rE" provider="MUX" %}
+
+<iframe
+  src="https://player.mux.com/4qRZDaxVFDzo01TC6TvS3iXwCaHqHXjyUzxNso00Bd01rE"
+  style="width: 100%; border: none; aspect-ratio: 16/9;"
+  allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+  allowfullscreen
+></iframe>
