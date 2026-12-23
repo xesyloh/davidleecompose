@@ -1,6 +1,8 @@
 ---
 title: "Fermentation - Original Score Composition"
 excerpt: "Original Score Composition"
+header:
+  teaser: /assets/images/ferment-thumbnail.jpeg
 ---
 
 **Role:** Composer
