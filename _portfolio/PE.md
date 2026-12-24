@@ -27,7 +27,7 @@ header:
 </audio>
 
 ## Lobby Theme
-<img src="{{ site.url }}{{ site.baseurl }}/assets/images/PE-lobby.png" alt="">
+<img src="{{ site.url }}{{ site.baseurl }}/assets/images/PE-lobby.JPg" alt="">
 
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/PE - Main Title Theme (Mastered).mp3' | relative_url }}" type="audio/mpeg">
