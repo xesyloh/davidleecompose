@@ -2,7 +2,7 @@
 title: "MRP Final - Original Score Composition"
 excerpt: "Original Score Composition"
 header:
-  teaser: /assets/images/asdf.jpg
+  teaser: /assets/images/dragonkin.png
 ---
 
 **Role:** Composer
