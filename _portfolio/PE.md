@@ -1,5 +1,5 @@
 ---
-title: "MRP Final - Original Score Composition"
+title: "Unreleased Game Project - Original Soundtrack Composition"
 excerpt: "Original Score Composition"
 header:
   teaser: /assets/images/dragonkin.png
