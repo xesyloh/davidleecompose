@@ -11,7 +11,7 @@ header:
 **What I did:** Composed original soundtracks for a game project for MRP Finals. Theme and tracks are inspired by medieval fantasy game Elden Ring, Final Fantasy XVI, 
 Legend of Zelda - Breath of the Wild, etc.
 
-## Video
+## Boss Battle Theme
 
 
 {% include video id="DwjYoqBZS1GybwvqggnrY47bthLtMnSWd9bBXHYkEwk" provider="MUX" %}
@@ -42,4 +42,16 @@ Legend of Zelda - Breath of the Wild, etc.
 **Above the Clouds (Evening Ver.)**
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/2 Menu Title (Evening Version).mp3' | relative_url }}" type="audio/mpeg">
+</audio>
+
+## Island Map Theme
+
+**Miyoko Bay Village (Morning Ver.)**
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/5 Miyoko Bay Village (Morning Version).mp3' | relative_url }}" type="audio/mpeg">
+</audio>
+
+**Miyoko Bay Village (Evening Ver.)**
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/6 Miyoko Bay Village (Evening Version).mp3' | relative_url }}" type="audio/mpeg">
 </audio>
