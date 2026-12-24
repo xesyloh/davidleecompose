@@ -26,3 +26,8 @@ header:
   <source src="{{ '/assets/audio/PE - Main Title Theme (Mastered).mp3' | relative_url }}" type="audio/mpeg">
 </audio>
 
+## Lobby Theme
+
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/PE - Main Title Theme (Mastered).mp3' | relative_url }}" type="audio/mpeg">
+</audio>
