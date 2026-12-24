@@ -10,6 +10,11 @@ header:
 
 **What I did:** Composed original soundtracks for an unreleased game project underway. Theme and tracks are inspired by fantasy, anime-style RPG set in a futuristic world with influences of Victorian architecture and settings.
 
-## Main Title Theme
+## ChronoRewind - The Great Ritual (Idle Game)
 
-<iframe src="https://store.steampowered.com/widget/4769770/" frameborder="0" width="646" height="190"></iframe>
+<iframe
+  src="https://player.mux.com/x6srrRq27svwcKWmFWgV400PI014DjfPsbpzbrYrB02hEY"
+  style="width: 100%; border: none; aspect-ratio: 16/9;"
+  allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+  allowfullscreen
+></iframe>
