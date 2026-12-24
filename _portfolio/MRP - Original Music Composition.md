@@ -28,18 +28,14 @@ Legend of Zelda - Breath of the Wild, etc.
 
 ## Main Title Theme
 
-<figure class="half">
-  <img src="/assets/images/genshintitlemorning.png" alt="First image">
-  <img src="/assets/images/genshintitlenight.png" alt="Second image">
-  <figcaption>Genshin Impact (2020) Menu Title loading screen; One morning (left) and one evening (right)</figcaption>
-</figure>
-
 <img src="{{ site.url }}{{ site.baseurl }}/assets/images/genshintitlemorning.png" alt="">
 
 **Above the Clouds (Morning Ver.)**
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/1 Menu Title (Morning Version).mp3' | relative_url }}" type="audio/mpeg">
 </audio>
+
+<img src="{{ site.url }}{{ site.baseurl }}/assets/images/genshintitlenight.png" alt="">
 
 **Above the Clouds (Evening Ver.)**
 <audio controls style="width:100%">
