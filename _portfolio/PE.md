@@ -2,7 +2,7 @@
 title: "Unreleased Game Project - Original Soundtrack Composition"
 excerpt: "Original Score Composition"
 header:
-  teaser: /assets/images/dragonkin.png
+  teaser: /assets/images/PE-randompic.jpg
 ---
 
 **Role:** Composer
