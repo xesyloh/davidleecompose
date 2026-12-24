@@ -8,7 +8,7 @@ header:
 **Role:** Composer
 **Tools:** Logic Pro X
 
-**What I did:** Composed original soundtracks for an unreleased game project underway. Theme and tracks are inspired by fantasy, anime-style RPG set in a futuristic world with influences of Victorian architecture and settings.
+**What I did:** This is an original soundtrack composition for a published idle game on Steam. The theme inspired by a sense of mystery and dark wizardry as players need to take on the role of Archmagic General ane make numerous choices in order to protect the kingdom from endless hordes of monsters.
 
 ## ChronoRewind - The Great Ritual (Idle Game)
 
