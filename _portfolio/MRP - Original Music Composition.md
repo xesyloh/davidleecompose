@@ -26,14 +26,13 @@ Legend of Zelda - Breath of the Wild, etc.
 **Video:** Elden Ring (2022) boss fight clip. All rights of the visual content belong to FromSoftware. I own strictly the audio demonstrated, and no part of the visual components.
 
 
+## Main Title Theme
+
 <figure class="half">
   <img src="/assets/images/genshintitlemorning.jpeg" alt="First image">
   <img src="/assets/images/genshintitlenight.jpeg" alt="Second image">
   <figcaption>Genshin Impact (2020) Menu Title loading screen; One morning (left) and one evening (right)</figcaption>
 </figure>
-
-## Audio
-
 
 **Above the Clouds (Morning Ver.)**
 <audio controls style="width:100%">
