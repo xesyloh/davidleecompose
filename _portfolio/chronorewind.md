@@ -2,7 +2,7 @@
 title: "EvershiftGames - ChronoRewind"
 excerpt: "Original Score Composition"
 header:
-  teaser: /assets/images/PE-randompic.jpg
+  teaser: /assets/images/chronoheader.jpg
 ---
 
 **Role:** Composer
