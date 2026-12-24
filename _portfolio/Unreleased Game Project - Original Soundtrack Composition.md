@@ -23,6 +23,6 @@ header:
 
 **Alternative Title Page Theme**
 <audio controls style="width:100%">
-  <source src="{{ '/assets/audio/1 Me.mp3' | relative_url }}" type="audio/mpeg">
+  <source src="{{ '/assets/audio/PE - Main Title Theme (Mastered).mp3' | relative_url }}" type="audio/mpeg">
 </audio>
 
