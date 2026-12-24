@@ -28,16 +28,16 @@ Legend of Zelda - Breath of the Wild, etc.
 
 ## Main Title Theme
 
+**Above the Clouds (Morning Ver.)**
 <img src="{{ site.url }}{{ site.baseurl }}/assets/images/genshintitlemorning.png" alt="">
 
-**Above the Clouds (Morning Ver.)**
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/1 Menu Title (Morning Version).mp3' | relative_url }}" type="audio/mpeg">
 </audio>
 
+**Above the Clouds (Evening Ver.)**
 <img src="{{ site.url }}{{ site.baseurl }}/assets/images/genshintitlenight.png" alt="">
 
-**Above the Clouds (Evening Ver.)**
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/2 Menu Title (Evening Version).mp3' | relative_url }}" type="audio/mpeg">
 </audio>
@@ -45,11 +45,13 @@ Legend of Zelda - Breath of the Wild, etc.
 ## Island Map Theme
 
 **Miyoko Bay Village (Morning Ver.)**
+<img src="{{ site.url }}{{ site.baseurl }}/assets/images/lurelinmorning.png" alt="">
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/5 Miyoko Bay Village (Morning Version).mp3' | relative_url }}" type="audio/mpeg">
 </audio>
 
 **Miyoko Bay Village (Evening Ver.)**
+<img src="{{ site.url }}{{ site.baseurl }}/assets/images/lurelinnight.png" alt="">
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/6 Miyoko Bay Village (Evening Version).mp3' | relative_url }}" type="audio/mpeg">
 </audio>
