@@ -16,7 +16,7 @@ feature_row:
   - title: "Music Composition"
     excerpt: "Original scores and adaptive music for games, from ambient to orchestral."
   - title: "Implementation"
-    excerpt: "Audio integration with middleware and engines such as FMOD, Wwise, Unity and Unreal."
+    excerpt: "Audio integration with middleware and engines such as FMOD, Wwise."
 ---
 
 {% include feature_row id="intro" type="center" %}
