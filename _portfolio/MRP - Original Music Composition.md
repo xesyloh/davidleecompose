@@ -29,8 +29,8 @@ Legend of Zelda - Breath of the Wild, etc.
 ## Main Title Theme
 
 <figure class="half">
-  <img src="/assets/images/genshintitlemorning.jpeg" alt="First image">
-  <img src="/assets/images/genshintitlenight.jpeg" alt="Second image">
+  <img src="/assets/images/genshintitlemorning.png" alt="First image">
+  <img src="/assets/images/genshintitlenight.png" alt="Second image">
   <figcaption>Genshin Impact (2020) Menu Title loading screen; One morning (left) and one evening (right)</figcaption>
 </figure>
 
