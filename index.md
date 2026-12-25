@@ -18,6 +18,10 @@ feature_row:
   - title: "Implementation"
     excerpt: "Audio integration with middleware and engines such as FMOD, Wwise."
 ---
+<meta http-equiv="refresh" content="0; url=/davidleecompose/David-Lee-Portfolio.html">
+
+[View the new portfolio](/davidleecompose/David-Lee-Portfolio.html)
+
 
 {% include feature_row id="intro" type="center" %}
 
