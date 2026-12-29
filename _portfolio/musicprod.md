@@ -54,3 +54,10 @@ header:
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/Gladys Cen - 你要跳舞嗎.mp3' | relative_url }}" type="audio/mpeg">
 </audio>
+
+**Gladys Cen - 西湖 (痛仰乐队 Miserable Faith Cover)**
+
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/Gladys - 西湖_1.mp3' | relative_url }}" type="audio/mpeg">
+</audio>
+
