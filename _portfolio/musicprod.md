@@ -12,6 +12,10 @@ header:
 
 ## Music Covers
 
+**“[G.E.M.鄧紫棋 - 情人 Valentine]” — [Cover by Winky Choi]**
 
-**Video:** Ylem's Cat Official Trailer by Diamond Cat Studio (钻石猫). All rights of the visual content belong to 钻石猫. I own strictly the audio demonstrated, and no part of the visual components.
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/情人wink.mp3' | relative_url }}" type="audio/mpeg">
+</audio>
 
+**Video:** 
