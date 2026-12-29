@@ -37,3 +37,8 @@ header:
   <source src="{{ '/assets/audio/Laura - Somebody Else_2.wav' | relative_url }}" type="audio/mpeg">
 </audio>
 
+**Ohlaur - I Might Say Something Stupid (Charli XCX Cover)**
+
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/Laura - I Might Say Sth Stupid_2.wav' | relative_url }}" type="audio/mpeg">
+</audio>
