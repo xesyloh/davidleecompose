@@ -12,7 +12,7 @@ header:
 
 ## Music Covers
 
-**[G.E.M.鄧紫棋 - 情人 Valentine] — [Cover by Winky Choi]**
+**Winky Choi - 情人 Valentine (G.E.M. 鄧紫棋 Cover)**
 
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/wink - valentine.mp3' | relative_url }}" type="audio/mpeg">
