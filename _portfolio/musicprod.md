@@ -42,3 +42,15 @@ header:
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/Laura - I Might Say Sth Stupid_2.wav' | relative_url }}" type="audio/mpeg">
 </audio>
+
+**Tony - Nikita (Elton John Cover)**
+
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/Tony - Nikita.mp3' | relative_url }}" type="audio/mpeg">
+</audio>
+
+**Gladys Cen - 你要跳舞嗎 (新裤子 New Pants Cover)**
+
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/Gladys Cen - 你要跳舞嗎.mp3' | relative_url }}" type="audio/mpeg">
+</audio>
