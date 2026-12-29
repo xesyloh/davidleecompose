@@ -24,3 +24,9 @@ header:
 <audio controls style="width:100%">
   <source src="{{ '/assets/audio/Winky - 你會不會.mp3' | relative_url }}" type="audio/mpeg">
 </audio>
+
+**Ohlaur - Oh Gemini (ROLE MODEL Cover)**
+
+<audio controls style="width:100%">
+  <source src="{{ '/assets/audio/Laura - Oh gemini_2.wav' | relative_url }}" type="audio/mpeg">
+</audio>
